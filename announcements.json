@@ -201,6 +201,22 @@
           "name": "aa2433e9-cd2c-42aa-aceb-efb62b139b54-2026 Budegt Meeting - Mailing Packet - FINAL.pdf"
         }
       ]
+    },
+    {
+      "id": "37831a49-e02e-49b1-b9a5-0b6f4e8d0ccb",
+      "title": "Statement",
+      "dateSent": "2026-12-10T16:01:51Z",
+      "audience": [
+        "Property Manager"
+      ],
+      "body": "<p>Please see the attached statement.</p><p>If you are enrolled in ACH (autopay), please note that ancillary charges are not<br>included in your automatic payment. Any additional charges - such as<br>surveillance, work orders, or similar items - must be paid separately by check<br>and submitted to the office.</p><p>If you have any questions, please feel free to contact me at 941-383-0492.</p><p>Thank you,<br>Antoinette</p>",
+      "attachments": [
+        {
+          "url": "https://officelam.github.io/lambiance-announcements/images/1RC3Sc2vLEQILepExFS0Q16YLSZcApoqe.pdf",
+          "type": "pdf",
+          "name": "ac38bc95-97dc-4d22-882b-49ce3db538b3-statement_office_account_121026.pdf"
+        }
+      ]
     }
   ]
 }
